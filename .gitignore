@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.fotos/
+yolo_datos/
+resultados_yolo26/
+Ultralytics/
+runs/
+manifiesto_yolo.csv
+/yolo26*-cls.pt
+*.log
+!/eval/manifiesto_yolo.csv
