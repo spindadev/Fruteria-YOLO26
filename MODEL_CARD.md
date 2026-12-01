@@ -8,4 +8,4 @@ Probé YOLO26n-cls y YOLO26s-cls usando la misma división de imágenes. Elegí 
 
 La idea es ayudar al personal de una frutería a decidir qué piezas revisar, la persona toma la decisión final. El modelo analiza lo que se ve en la foto, por lo que una clasificación como fresca no garantiza que la pieza sea segura para comer ni que esté bien por dentro.
 
-Como siguiente paso, hace falta probarlo con fotos de otras piezas, cámaras y fondos, y revisar con el personal si el nivel de confianza elegido funciona para su trabajo.
+Lo próximo que tendría que hacer, sería probarlo con fotos de otras piezas, cámaras y fondos, y revisar con el personal si el nivel de confianza elegido funciona para su trabajo.
