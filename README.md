@@ -45,4 +45,4 @@ La tecla + sube el umbral, - lo baja y Q cierra la ventana. Para reproducir la d
 El modelo ayuda a identificar frutas y verduras que parecen estar deterioradas, pero cosas como el fondo, la madurez y que haya varias piezas en la foto pueden alterar la predicción y complicarla más. La persona debe revisar la pieza antes de decidir qué hacer con ella. Una foto por sí sola no permite asegurar que sea segura para comer.
 
 ## Uso de IA generativa y créditos
-Usé Codex para apoyarme con el código, resolver un problema de versiones en Colab y revisar algunas imágenes
+Usé Codex para apoyarme con el código, resolver un problema de versiones en Colab, revisar algunas imágenes y ayudarme con parte de la documentación complicada como en LICENSE
