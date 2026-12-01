@@ -1,0 +1,2 @@
+# Sensibilidad por oclusión
+Para cada ejemplo interno se reemplaza temporalmente un parche de la imagen por su color medio. El mapa muestra dónde cae la confianza de la clase inicial. Estos mapas ayudan a detectar sensibilidad al fondo y a la iluminación. La prueba de oclusión mide el efecto de ese cambio específico en los píxeles. [Mapas de tres productos](figuras/oclusion.png) · [Análisis de errores](errores.md)

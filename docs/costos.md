@@ -1,0 +1,2 @@
+# Costos
+El ajuste y la exportación se ejecutaron en un Ryzen 5 5600X. La inferencia CPU usó cuatro hilos. La descarga inicial requiere transferir alrededor de 3.9 GB. Se reutilizan las descargas durante la sesión. En una instalación de frutería habría que considerar cámara, iluminación, electricidad y tiempo de inspección. La prueba local aprovechó hardware existente y no tuvo un cargo de nube medido. Aún no se ha medido el ahorro en tiempo de inspección en una tienda real.
