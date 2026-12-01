@@ -1,0 +1,14 @@
+{
+  "pesos": "resultados_yolo26\\yolo26s-cls\\weights\\best.torchscript",
+  "cpu_hilos": 4,
+  "latencia": {
+    "PyTorch": {
+      "mediana_ms": 8.541799999875366,
+      "p95_ms": 9.472390000701125
+    },
+    "TorchScript": {
+      "mediana_ms": 7.416150000608468,
+      "p95_ms": 8.377549999840992
+    }
+  }
+}

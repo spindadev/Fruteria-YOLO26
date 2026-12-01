@@ -1,0 +1,25 @@
+producto,fila,revision_visual_asistida,observacion
+apple,66,compatible,Piel visible sin lesión clara
+apple,187,ambiguo,Varias piezas en la foto
+apple,101,compatible,Piel visible sin lesión clara
+apple,193,compatible,Color y forma esperables
+apple,1676,compatible,Lesión oscura extensa
+apple,1694,ambiguo,Piezas con apariencias diferentes
+apple,1752,ambiguo,Área oscura con iluminación variable
+apple,1763,compatible,Herida visible
+banana,322,compatible,Manchas leves dispersas
+banana,275,ambiguo,Madurez avanzada y manchas
+banana,254,ambiguo,Madurez avanzada y manchas
+banana,359,compatible,Manchas leves
+banana,1902,compatible,Oscurecimiento amplio
+banana,1987,compatible,Oscurecimiento amplio
+banana,1894,compatible,Oscurecimiento amplio
+banana,1855,compatible,Oscurecimiento marcado
+tomato,1629,compatible,Sin lesión clara
+tomato,659,compatible,Sin lesión clara
+tomato,1753,compatible,Sin lesión clara
+tomato,668,compatible,Sin lesión clara
+tomato,182,compatible,Arrugamiento visible
+tomato,314,compatible,Arrugamiento visible
+tomato,154,compatible,Lesión visible
+tomato,249,ambiguo,Dos piezas con apariencias distintas
