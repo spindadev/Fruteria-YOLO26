@@ -1,7 +1,11 @@
 # Modelo de clasificación con YOLO26
 
-La entrada es un cuadro con una sola manzana, plátano o tomate. La salida indica ausencia o presencia de deterioro exterior visible. Una predicción por debajo del umbral configurado conduce a inspección humana. La confianza de softmax puede ser elevada en escenas desconocidas.
+El modelo recibe una imagen de una sola manzana, plátano o tomate y la clasifica como fresca o podrida según su apariencia, y si la confianza queda por debajo del valor establecido, se le pide que una persona revise la pieza. También puede equivocarse aunque muestre una confianza alta, especialmente con imágenes diferentes a las del entrenamiento.
 
-La descarga usa tres conjuntos públicos de Hugging Face. Los ejemplos de manzana y plátano del conjunto FruitVision se reservan para la prueba externa. La prueba de tomate se limita a su fuente original. El uso previsto es ayudar al personal de frutería a priorizar la inspección. La seguridad alimentaria y los daños internos requieren métodos adicionales.
+Usé una colección de frutas frescas y podridas, otra de tomates y una tercera llamada FruitVision para hacer una prueba con imágenes de otra fuente descargadas desde hugging face. Para tomate, las fotos de prueba vienen del mismo dataset que las de entrenamiento, aunque son imágenes separadas.
 
-Se ajustaron dos variantes de clasificación YOLO26 con las mismas particiones. El proceso selecciona por F1 macro en validación y reserva la prueba para evaluar la variante elegida. Los resultados por producto permiten identificar falsas alarmas y deterioros omitidos. El operador conserva la decisión final. En una prueba futura conviene recoger fotos con otras piezas, cámaras y fondos y comprobar el desempeño del umbral con el usuario real.
+Probé YOLO26n-cls y YOLO26s-cls usando la misma división de imágenes. Elegí el modelo con mejor F1 macro en validación y después lo evalué con las imágenes de prueba y también revisé los resultados de cada producto para saber en cuáles se equivocaba más.
+
+La idea es ayudar al personal de una frutería a decidir qué piezas revisar, la persona toma la decisión final. El modelo analiza lo que se ve en la foto, por lo que una clasificación como fresca no garantiza que la pieza sea segura para comer ni que esté bien por dentro.
+
+Como siguiente paso, hace falta probarlo con fotos de otras piezas, cámaras y fondos, y revisar con el personal si el nivel de confianza elegido funciona para su trabajo.
