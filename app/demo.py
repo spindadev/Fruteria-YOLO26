@@ -30,7 +30,8 @@ def demo(pesos, fuente="0", umbral=.75, guardar=None, sin_ventana=False):
             tiempos.append(ms)
             cv2.rectangle(imagen,(0,0),(imagen.shape[1],70),(20,20,20),-1)
             cv2.putText(imagen,f"{etiqueta}  {p:.0%}",(10,25),0,.65,(255,255,255),2)
-            cv2.putText(imagen,f"{ms:.0f} ms  |  Umbral {umbral:.2f}",(10,54),0,.5,(255,255,255),1)
+            fps = 1000.0 / max(ms, 1e-6)
+            cv2.putText(imagen, f"{fps:.0f} FPS ({ms:.0f} ms)  |  Umbral {umbral:.2f}", (10, 54), 0, .5, (255, 255, 255), 1)
             if guardar:
                 if video is None:
                     video=cv2.VideoWriter(guardar,cv2.VideoWriter_fourcc(*"mp4v"),
