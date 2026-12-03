@@ -1,2 +1,3 @@
+#Instalar estos requerimientos para que funcione correctamente el programa
 ultralytics==8.4.0
 pyarrow==23.0.1
