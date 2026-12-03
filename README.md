@@ -16,6 +16,7 @@ Cuadro RGB → recorte y escala a 128 px → extractor YOLO26
             → etiqueta o revisión manual → anotación del cuadro
 ```
 En la Unidad 2 usamos YOLO26 para trabajar con video y autopartes, y para mi proyecto, con ayuda de Codex, elegí dos variantes de YOLO26 para clasificar cada pieza como fresca o podrida. Probé YOLO26n-cls y YOLO26s-cls con la misma resolución de imagen y seleccioné la semilla en 42 para que el experimento fuera más fácil de repetir. Al final elegí YOLO26s-cls porque obtuvo un F1 macro de 0.989 en validación, y  0.967 en YOLO26n-cls.
+Consulta los detalles completos en la [ficha técnica (datasheet)](docs/datasheet.md).
 ## Resultados principales
 | Evaluación | Imágenes | F1 macro | Matriz, filas reales y columnas predichas |
 |---|---:|---:|---|
