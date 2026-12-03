@@ -25,7 +25,7 @@ En la Unidad 2 usamos YOLO26 para trabajar con video y autopartes, y para mi pro
 Orden de clases: fresca y deteriorada. La prueba externa omitió 24 de 40 manzanas deterioradas. [Evaluación por producto](eval/auditoria_subgrupos.ipynb) · [Ejemplos de errores](docs/errores.md)
 
 ## Instalación y reproducción
-Usa Python 3.12 y ejecuta desde la raíz del repositorio.
+Python 3.12 y ejecuta desde la raíz del repositorio.
 ```bash
 python -m pip install -r requirements.txt
 python -m src.datos
